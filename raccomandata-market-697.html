@@ -316,7 +316,35 @@
 
         <div class="info-card">
 
-          <h2>Se hai poco tempo</h2>
+          <h2>Prefissi 697 presenti nel nostro database</h2>
+
+        <p>
+          Il database distingue il prefisso generale 697 da alcune sequenze
+          più lunghe. Quando il codice inserito contiene una di queste
+          sequenze, il decoder controlla prima la corrispondenza più specifica.
+          Le categorie qui sotto descrivono le associazioni informative del
+          nostro archivio e non sono una classificazione ufficiale.
+        </p>
+
+                <div class="info-card">
+          <h3>Dettaglio delle schede disponibili</h3>
+          <ul>
+            <li><strong>697:</strong> fisco e riscossione; possibili comunicazioni fiscali, richieste di chiarimenti o pagamenti.</li>
+            <li><strong>6970:</strong> INPS e previdenza; possibili comunicazioni su pensioni, contributi o prestazioni.</li>
+            <li><strong>6971:</strong> fisco, previdenza e pagamenti; possibili comunicazioni fiscali, previdenziali, bancarie o di pagamento.</li>
+            <li><strong>6972:</strong> fisco, previdenza e pagamenti; possibili comunicazioni fiscali, previdenziali, bancarie o di pagamento.</li>
+            <li><strong>6975:</strong> fisco, previdenza e pagamenti; possibili comunicazioni fiscali, previdenziali, bancarie o di pagamento.</li>
+          </ul>
+        </div>
+
+        <p>
+          Esempio pratico: un codice che inizia con 6970 viene associato alla
+          scheda 6970, se presente, prima della scheda generale 697. Questo
+          rende il risultato più specifico rispetto al prefisso generale, ma
+          non identifica con certezza il mittente.
+        </p>
+
+        <h2>Se hai poco tempo</h2>
 
           <p>
             <strong>
@@ -650,6 +678,24 @@
         </div>
 
 
+        <h2>Verifica della spedizione con le fonti ufficiali</h2>
+
+        <p>
+          Per conoscere gli aggiornamenti della spedizione, inserisci il codice
+          completo nel servizio
+          <a href="https://www.poste.it/cerca-spedizioni" target="_blank" rel="noopener noreferrer">Cerca Spedizioni di Poste Italiane</a>.
+          Le <a href="https://www.poste.it/assistenza/faq-spedizioni-e-consegne/" target="_blank" rel="noopener noreferrer">FAQ ufficiali sulle spedizioni</a>
+          spiegano anche quali informazioni usare per il tracciamento e cosa
+          controllare quando la consegna non riesce.
+        </p>
+
+        <p>
+          Questi strumenti ufficiali verificano la spedizione tramite il codice
+          completo; non confermano che il prefisso 697 corrisponda a un mittente
+          specifico. L'associazione del 697 descritta in questa guida rimane
+          quindi indicativa.
+        </p>
+
         <h2>Nota sull'attendibilità</h2>
 
         <p>
@@ -678,96 +724,39 @@
        ===================================================== -->
 
   <footer class="site-footer">
-    <div class="container">
-
-      <div class="footer-grid">
-
-
-        <div class="footer-brand">
-
-          <a
-            class="site-logo"
-            href="/"
-            aria-label="RaccomandataMarket.com - Home"
-          >
-            <span class="logo-mark" aria-hidden="true">RM</span>
-            <span>RaccomandataMarket.com</span>
-          </a>
-
-          <p>
-            Strumento informativo indipendente per comprendere in modo
-            indicativo i codici delle raccomandate e gli avvisi di
-            giacenza.
-          </p>
-
-        </div>
-
-
-        <div class="footer-links">
-
-          <h2>Informazioni</h2>
-
-          <ul>
-            <li>
-              <a href="/chi-siamo">Chi siamo</a>
-            </li>
-            <li>
-              <a href="/contatti">Contatti</a>
-            </li>
-            <li>
-              <a href="/privacy">Privacy</a>
-            </li>
-            <li>
-              <a href="/disclaimer">Disclaimer</a>
-            </li>
-          </ul>
-
-        </div>
-
-
-        <div class="footer-links">
-
-          <h2>Strumenti</h2>
-
-          <ul>
-            <li>
-              <a href="/#verifica-codice">
-                Verifica codice
-              </a>
-            </li>
-            <li>
-              <a href="/#codici">
-                Elenco codici
-              </a>
-            </li>
-            <li>
-              <a href="/#guida">
-                Guida
-              </a>
-            </li>
-          </ul>
-
-        </div>
-
-      </div>
-
-
-      <div class="footer-bottom">
-
-        <p>
-          © 2026 RaccomandataMarket.com
-        </p>
-
-        <p>
-          Sito informativo indipendente. Le identificazioni basate sui
-          codici sono indicative e non sostituiscono le informazioni
-          ufficiali.
-        </p>
-
-      </div>
-
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="site-logo footer-logo" href="/" aria-label="RaccomandataMarket.com">
+        <span class="logo-mark" aria-hidden="true">RM</span>
+        <span>RaccomandataMarket.com</span>
+      </a>
+      <p>Strumento informativo indipendente per interpretare in modo indicativo i codici delle raccomandate e comprendere meglio gli avvisi di giacenza.</p>
     </div>
-  </footer>
+    <div class="footer-links">
+      <h2>Strumento</h2>
+      <ul>
+        <li><a href="/#verifica-codice">Verifica codice</a></li>
+        <li><a href="/codici-raccomandata-market">Elenco codici</a></li>
+        <li><a href="/#guida">Guida</a></li>
+        <li><a href="/#faq">FAQ</a></li>
+        <li><a href="/blog">Guide e articoli</a></li>
+      </ul>
+    </div>
+    <div class="footer-links">
+      <h2>Informazioni</h2>
+      <ul>
+        <li><a href="/chi-siamo">Chi siamo</a></li>
+        <li><a href="/risorse">Risorse ufficiali</a></li>
+        <li><a href="/contatti">Contatti</a></li>
+        <li><a href="/privacy">Privacy</a></li>
+        <li><a href="/disclaimer">Disclaimer</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>© 2026 RaccomandataMarket.com — Sito informativo indipendente. Nessuna affiliazione con Poste Italiane o con gli enti citati.</p>
+  </div>
+</footer>
 
 </body>
 </html>
