@@ -360,14 +360,20 @@
       item.category || item.type || 'Comunicazioni da verificare',
       4
     );
+    const afterPickupItems = Array.isArray(item.afterPickup)
+      ? item.afterPickup.filter(Boolean).slice(0, 4)
+      : [];
     const afterText = String(item.nextStep ||
       'Identifica il mittente, leggi la causale e controlla eventuali richieste e scadenze.')
       .replace(/^Dopo il ritiro,?\s*/i, '');
     const afterSentences = afterText.match(/[^.!?]+[.!?]?/g) || [];
-    const afterPickup = limitWords(
+    const afterPickupFallback = limitWords(
       afterSentences.map(s => s.trim()).filter(Boolean).slice(0, 3).join(' '),
       45
     );
+    const afterPickupContent = afterPickupItems.length
+      ? renderList(afterPickupItems, 'Controlla mittente, richieste e scadenze nella comunicazione.')
+      : `<p class="result-visual-next-intro">${escapeHTML(afterPickupFallback)}</p>`;
     const senderLabel = item.confidence === 'insufficiente'
       ? 'Mittente non identificabile dal prefisso'
       : 'Possibili mittenti';
@@ -440,7 +446,7 @@
             <span class="result-section-icon result-section-icon-success" aria-hidden="true">✓</span>
             <div class="result-section-content">
               <h3>Dopo il ritiro</h3>
-              <p class="result-visual-next-intro">${escapeHTML(afterPickup)}</p>
+              ${afterPickupContent}
             </div>
           </section>
 
