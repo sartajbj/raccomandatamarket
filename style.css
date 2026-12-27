@@ -3136,3 +3136,24 @@ p {
 @media (max-width: 380px) {
   .result-pickup-options div { grid-template-columns: 1fr; gap: 3px; }
 }
+
+/* Compact spacing for the quick answer directly below the decoder. */
+#risposta-rapida {
+  padding: 32px 0 24px;
+}
+
+#risposta-rapida .article-content h2 {
+  margin-bottom: 10px;
+}
+
+#risposta-rapida .article-content p {
+  margin-bottom: 10px;
+}
+
+#risposta-rapida .article-content p:last-child {
+  margin-bottom: 0;
+}
+
+#risposta-rapida + #come-usare {
+  padding-top: 48px;
+}
